@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ASTCryptoMarket.Application.Tests/ASTCryptoMarket.Application.Tests.csproj" />
+  <Project Path="ASTCryptoMarket.Application/ASTCryptoMarket.Application.csproj" />
+  <Project Path="ASTCryptoMarket.Console/ASTCryptoMarket.Console.csproj" />
+  <Project Path="ASTCryptoMarket.Domain/ASTCryptoMarket.Domain.csproj" />
+  <Project Path="ASTCryptoMarket.Infrastructure.Tests/ASTCryptoMarket.Infrastructure.Tests.csproj" />
+  <Project Path="ASTCryptoMarket.Infrastructure/ASTCryptoMarket.Infrastructure.csproj" />
+</Solution>
